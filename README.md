@@ -1,4 +1,4 @@
-# 7 Days to Die v3.4 – Tarkov MOD
+# 7 Days To Die v3.4 – Tarkov MOD
 
 ## Download
 
